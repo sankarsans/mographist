@@ -195,7 +195,19 @@ export default function ServiceProcess() {
             gap: 3rem 2rem;
           }
           .process-timeline-line {
-            display: none;
+            height: 88%;
+            background-image: radial-gradient(circle, #e58223 4px, transparent 1px);
+            background-size: 2px 11px;
+            background-repeat: repeat-y;
+          }
+          .node-title, .node-desc {
+            padding-left: 3.5rem;
+           
+          }
+            .node-title{
+             padding-top: 0.5rem;}
+          .node-bullet {
+            position: absolute;
           }
         }
 
