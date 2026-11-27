@@ -144,9 +144,9 @@ export default function HeroBannerShowreel() {
         }
 
         .hero-heading {
-          font-size: clamp(1.5rem, 5vw, 6rem);
+          font-size: clamp(2rem, 5vw, 6rem);
           font-weight: 900;
-          line-height: 0.95;
+          line-height: 1.3;
           letter-spacing: 0.04em;
           margin-bottom: 2rem;
         }
@@ -236,7 +236,7 @@ export default function HeroBannerShowreel() {
           >
             <div className="row">
               <div className="col-12 text-center pt-lg-5 mt-lg-5">
-                <span className="hero-tag pt-lg-5 mt-lg-5">
+                <span className="hero-tag pt-5 mt-lg-5">
                   A CREATIVE MOTION STUDIO THAT MAKES YOU
                 </span>
                 <h1 className="hero-heading">
