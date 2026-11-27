@@ -215,6 +215,11 @@ export default function HeroBannerShowreel() {
           transition: opacity 0.2s ease;
           pointer-events: none;
         }
+           @media (max-width: 766.98px) {
+            .hero-tag::before{
+          display: none;}
+           }
+         
       `}</style>
 
       {/* Runway wrapper providing scrolling space */}
@@ -231,7 +236,7 @@ export default function HeroBannerShowreel() {
           >
             <div className="row">
               <div className="col-12 text-center pt-lg-5 mt-lg-5">
-                <span className="hero-tag pt-lg-5">
+                <span className="hero-tag pt-lg-5 mt-lg-5">
                   A CREATIVE MOTION STUDIO THAT MAKES YOU
                 </span>
                 <h1 className="hero-heading">

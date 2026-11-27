@@ -52,7 +52,7 @@ const Contact = () => {
           <h2
             className="fw-bold mb-4  mx-auto"
             style={{
-              fontSize: '2.8rem',
+              fontSize: 'clamp(1.85rem, 4vw, 2.8rem)',
               lineHeight: '1.2',
               maxWidth: '650px',
               color: 'rgba(0, 0, 0, 1)',

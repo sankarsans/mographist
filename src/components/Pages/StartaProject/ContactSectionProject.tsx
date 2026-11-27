@@ -300,6 +300,12 @@ const ContactSectionProject = () => {
         .sub-footer-link:hover {
           color: #a1a1aa;
         }
+            @media (max-width: 766.98px) {
+         
+           .mt-xs-0{
+           margin-top: 2rem !important;
+           } 
+        }
        
       `}</style>
 

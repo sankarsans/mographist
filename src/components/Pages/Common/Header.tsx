@@ -135,7 +135,21 @@ export default function Header() {
         }
 
         /* Ensure mobile dropdown stays readable over banner background */
-        @media (max-width: 991.98px) {
+        @media (max-width: 766.98px) {
+          .custom-navbar{
+            padding:0;
+            .container {
+            border-radius: 0;
+            }
+          }
+          .navbar-toggler-icon {
+            filter: invert(1) brightness(2);
+          }
+          .navbar-brand{
+            img{
+            width: 70px;
+            }
+          }
           .navbar-collapse.show {
             background-color: #ffffff;
             padding: 1rem;
@@ -143,7 +157,12 @@ export default function Header() {
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
             margin-top: 0.75rem;
             .nav-link-custom {
-              color: #000 !important;}
+              color: #000 !important;
+            }
+            .nav-link {
+              padding: 0 !important;
+              padding-bottom: 0.5rem !important;
+            }
           }
         }
       `}</style>
@@ -180,7 +199,7 @@ export default function Header() {
             id="navbarContent"
           >
             <ul
-              className={`navbar-nav ms-auto align-items-lg-center my-3 my-lg-0 gap-lg-1 ${
+              className={`navbar-nav ms-auto align-items-lg-center my-lg-3 my-lg-0 gap-lg-1 ${
                 isHomePage ? 'border-active' : ''
               }`}
             >

@@ -148,7 +148,7 @@ const VideoCarouselSection = () => {
         /* Fixed dimensions to calculate precise pixel gaps */
         .slide-card {
           position: absolute;
-          width: 540px;
+          width: 750px;
           height: 430px;
           border-radius: 32px;
           overflow: hidden;

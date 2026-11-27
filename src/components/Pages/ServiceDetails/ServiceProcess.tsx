@@ -131,8 +131,8 @@ export default function ServiceProcess() {
           left: 20px;
           right: calc(20% - 20px);
           height: 2px;
-          background-image: radial-gradient(circle, #e58223 1px, transparent 1px);
-          background-size: 8px 2px;
+         background-image: radial-gradient(circle, #e58223 3px, transparent 1px);
+          background-size: 12px 3px;
           background-repeat: repeat-x;
           z-index: 0;
         }
@@ -210,6 +210,9 @@ export default function ServiceProcess() {
           }
           .process-subtext {
             margin-bottom: 3.5rem;
+          }
+          .process-wrapper{
+            padding: 3rem 1rem;  
           }
         }
       `}</style>

@@ -23,7 +23,7 @@ const OtherServices = () => {
           font-weight: 700;
           color: #0b0b0b;
           margin-bottom: 1.75rem;
-          padding-left: 7rem;
+          // padding-left: 7rem;
           letter-spacing: -0.02em;
         }
 
@@ -97,9 +97,10 @@ const OtherServices = () => {
       `}</style>
 
       <section className="other-services-section">
-        <div className="other-services-container">
+        <div className="container">
           <h2 className="other-services-heading">Other Services</h2>
-
+        </div>
+        <div>
           <div className="other-services-marquee">
             <div className="other-services-track">
               {/* First set of items */}

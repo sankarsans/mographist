@@ -125,91 +125,113 @@ const PortfolioGallery = () => {
   });
 
   return (
-    <div className="container py-5 mt-3">
-      <div className="d-flex mb-4 justify-content-between">
-        <div className="d-flex gap-3">
-          {categories.map((category) => {
-            const isActive = activeFilter === category;
-            return (
-              <button
-                key={category}
-                onClick={() => setActiveFilter(category)}
-                className={`btn px-4 py-2 fw-semibold borderColor backgroundColor"}`}
-                style={{
-                  borderRadius: '12px',
-                  fontSize: '0.9rem',
-                  borderColor: isActive ? '#6f42c1' : 'rgba(227, 227, 227, 1)',
-                  color: isActive ? '#6f42c1' : '#212121',
-                  backgroundColor: isActive
-                    ? 'rgba(235, 231, 255, 1)'
-                    : 'rgba(246, 246, 246, 1)',
-                }}
-              >
-                {category}
-              </button>
-            );
-          })}
-        </div>
-        <div className="justify-content-end">
-          <ProjectSearch onSearch={(value) => setSearchTerm(value)} />
-        </div>
-      </div>
+    <>
+      <style>{`
+       @media (max-width: 766.98px) {
+        .portpolio-tab{
+            overflow-x: auto;
+           
+        }
+             .search-bar{
+             margin-top: 1rem;
+              // padding-left: 1rem;
+            }
+              .project-search-wrapper{
+              max-width: 100%!important;}
+      }
+    `}</style>
 
-      <div className="row g-4">
-        {filteredItems.map((item) => (
-          <div
-            style={{ cursor: 'pointer' }}
-            onClick={() => handleClick(item.id.toString())}
-            key={item.id}
-            className={item.className}
-          >
-            <div className="card border-0 bg-transparent h-100 mb-5">
-              <div
-                className="position-relative overflow-hidden mb-3"
-                style={{ borderRadius: '40px', aspectRatio: '1 / 1' }}
-              >
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-100 h-100"
+      <div className="container py-5 mt-3">
+        <div className="d-flex mb-4 justify-content-between flex-column flex-md-row">
+          <div className="d-flex gap-3 portpolio-tab">
+            {categories.map((category) => {
+              const isActive = activeFilter === category;
+              return (
+                <button
+                  key={category}
+                  onClick={() => setActiveFilter(category)}
+                  className={`btn px-4 py-2 fw-semibold borderColor backgroundColor"}`}
                   style={{
-                    objectFit: 'cover',
-                  }}
-                />
-              </div>
-
-              <div className="card-body p-0">
-                <h6
-                  className="fw-bold text-dark mb-1"
-                  style={{
-                    fontSize: '1.05rem',
-                    lineHeight: '1.3',
-                    color: 'rgba(0, 0, 0, 1)',
+                    borderRadius: '12px',
+                    fontSize: '0.9rem',
+                    borderColor: isActive
+                      ? '#6f42c1'
+                      : 'rgba(227, 227, 227, 1)',
+                    color: isActive ? '#6f42c1' : '#212121',
+                    backgroundColor: isActive
+                      ? 'rgba(235, 231, 255, 1)'
+                      : 'rgba(246, 246, 246, 1)',
                   }}
                 >
-                  {item.title}
-                </h6>
-                <p
-                  className="text-muted mb-0"
-                  style={{ fontSize: '0.85rem', color: 'rgba(77, 77, 77, 1)' }}
+                  {category}
+                </button>
+              );
+            })}
+          </div>
+          <div className="justify-content-end search-bar">
+            <ProjectSearch onSearch={(value) => setSearchTerm(value)} />
+          </div>
+        </div>
+
+        <div className="row g-4">
+          {filteredItems.map((item) => (
+            <div
+              style={{ cursor: 'pointer' }}
+              onClick={() => handleClick(item.id.toString())}
+              key={item.id}
+              className={item.className}
+            >
+              <div className="card border-0 bg-transparent h-100 mb-5">
+                <div
+                  className="position-relative overflow-hidden mb-3"
+                  style={{ borderRadius: '40px', aspectRatio: '1 / 1' }}
                 >
-                  {item.client} · {item.type} · {item.year}
-                </p>
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="w-100 h-100"
+                    style={{
+                      objectFit: 'cover',
+                    }}
+                  />
+                </div>
+
+                <div className="card-body p-0">
+                  <h6
+                    className="fw-bold text-dark mb-1"
+                    style={{
+                      fontSize: '1.05rem',
+                      lineHeight: '1.3',
+                      color: 'rgba(0, 0, 0, 1)',
+                    }}
+                  >
+                    {item.title}
+                  </h6>
+                  <p
+                    className="text-muted mb-0"
+                    style={{
+                      fontSize: '0.85rem',
+                      color: 'rgba(77, 77, 77, 1)',
+                    }}
+                  >
+                    {item.client} · {item.type} · {item.year}
+                  </p>
+                </div>
               </div>
             </div>
-          </div>
-        ))}
-      </div>
-
-      {filteredItems.length === 0 && (
-        <div className="text-center py-5">
-          <p className="text-muted">
-            No portfolio items found in this category. Please try a different
-            category or search term.
-          </p>
+          ))}
         </div>
-      )}
-    </div>
+
+        {filteredItems.length === 0 && (
+          <div className="text-center py-5">
+            <p className="text-muted">
+              No portfolio items found in this category. Please try a different
+              category or search term.
+            </p>
+          </div>
+        )}
+      </div>
+    </>
   );
 };
 

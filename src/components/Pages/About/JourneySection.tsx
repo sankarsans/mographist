@@ -84,8 +84,15 @@ const StoryJourneySection = () => {
           .story-journey-section {
             padding: 4rem 0;
           }
+            .count-section{
+              margin-top: 2rem;
+              border-radius: 10px;
+              background: none;
+              background-color: #473a22;
+            }
             .stat-card{
-            border: none !important;}
+              border: none !important;
+            }
           .story-heading {
             margin-bottom: 2.5rem;
           }

@@ -114,7 +114,7 @@ export default function WhyChooseUs() {
             gap: 1.25rem;
           }
           .why-choose-section {
-            padding: 5rem 1.25rem;
+            padding: 2rem 1.25rem;
           }
           .why-choose-desc {
             margin-bottom: 2.5rem;

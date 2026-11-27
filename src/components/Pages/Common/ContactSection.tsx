@@ -273,6 +273,9 @@ const ContactSection = () => {
           .form-card {
             padding: 2rem 1.5rem;
           }
+           .mt-xs-0{
+           margin-top: 2rem !important;
+           } 
         }
           .copyright-text,
         .sub-footer-link {
@@ -661,7 +664,12 @@ const ContactSection = () => {
           }}
         >
           <div className="footer-logo pt-5 px-4">
-            <img src={logo} className="img-fluid" alt="Logo" />
+            <img
+              src={logo}
+              className="img-fluid"
+              alt="Logo"
+              style={{ width: '100%' }}
+            />
           </div>
           <div className="container">
             <div className="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3 px-lg-5">

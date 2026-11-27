@@ -134,8 +134,7 @@ export default function Why() {
 
         .impact-grid {
           display: grid;
-          grid-template-columns: 1fr 1fr 1fr;
-        //   grid-template-rows: 155px 162px;
+          grid-template-columns: repeat(12, 1fr);
           gap: 20px;
         }
 
@@ -143,41 +142,46 @@ export default function Why() {
           position: relative;
           overflow: hidden;
           border-radius: 32px;
-          padding: 40px 20px;
+          padding: 36px 24px;
           display: flex;
           flex-direction: column;
           min-width: 0;
           transition: all 0.3s ease;
-          &:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.15);
-            transition: all 0.3s ease;
-            }
         }
 
+        .impact-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Column 1: Tall left card (4 cols wide, spans both rows) */
         .impact-card-large {
-          grid-column: 1;
+          grid-column: 1 / 5;
           grid-row: 1 / 3;
-          padding: 20px 16px;
+          padding: 36px 24px;
         }
 
+        /* Row 1, Middle: Narrower card (3 cols wide) */
         .partner-card {
-          grid-column: 2;
+          grid-column: 5 / 9;
           grid-row: 1;
         }
 
+        /* Row 1, Right: Wider card (5 cols wide) */
         .screen-card {
-          grid-column: 3;
+          grid-column: 9 / 13;
           grid-row: 1;
         }
 
+        /* Row 2, Middle: Wider card (5 cols wide) */
         .ai-card {
-          grid-column: 2;
+          grid-column: 5 / 10;
           grid-row: 2;
         }
 
+        /* Row 2, Right: Narrower card (3 cols wide) */
         .stories-card {
-          grid-column: 3;
+          grid-column: 10 / 13;
           grid-row: 2;
         }
 
@@ -274,7 +278,7 @@ export default function Why() {
 
         @media (min-width: 992px) {
           .impact-grid {
-            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-columns: repeat(12, 1fr);
           }
 
           .impact-card {
